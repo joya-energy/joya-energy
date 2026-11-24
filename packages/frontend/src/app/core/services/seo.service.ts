@@ -67,4 +67,26 @@ export class SEOService {
       this.meta.updateTag({ property: 'twitter:image', content: data.image });
     }
   }
+
+  /**
+   * Upsert a JSON-LD script in <head>. Pass null to remove that id.
+   */
+  setJsonLd(id: string, data: Record<string, unknown> | null): void {
+    const existing = this.document.getElementById(id);
+    if (data === null) {
+      existing?.remove();
+      return;
+    }
+
+    const script =
+      existing instanceof HTMLScriptElement
+        ? existing
+        : this.document.createElement('script');
+    script.id = id;
+    script.type = 'application/ld+json';
+    script.textContent = JSON.stringify(data);
+    if (!existing) {
+      this.document.head.appendChild(script);
+    }
+  }
 }

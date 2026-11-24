@@ -176,13 +176,36 @@ export class LandingComponent implements OnInit, AfterViewInit {
 
   ngOnInit(): void {
     this.seoService.setSEO({
-      title: 'Joya Energy — Joya investit. Vous économisez.',
+      title: 'Joya Energy - Panneaux photovoltaïques sans investissement',
       description:
-        "0 DT d'investissement initial. Joya installe et mesure, vous payez sur résultat, suivi en direct dans Joya OS.",
+        "0 DT d'investissement initial : Joya Energy installe et pilote vos panneaux photovoltaïques. Réduisez votre facture STEG et payez sur les économies.",
       url: 'https://joya-energy.com/',
       image: 'https://joya-energy.com/handoff/images/hero-solar-roof-sunset.jpg',
       keywords:
-        'solaire Tunisie, énergie solaire PME, Joya Energy, tiers-investissement, économies énergie entreprise',
+        'panneaux photovoltaïques, panneaux solaires, énergie solaire, photovoltaïque sans investissement, facture STEG, CO2 évité, Joya Energy Tunisie',
+    });
+
+    this.seoService.setJsonLd('joya-localbusiness-jsonld', {
+      '@context': 'https://schema.org',
+      '@type': 'LocalBusiness',
+      name: 'Joya Energy',
+      description:
+        "Entreprise de services énergétiques : panneaux photovoltaïques sans investissement initial en Tunisie.",
+      url: 'https://joya-energy.com/',
+      logo: 'https://joya-energy.com/logo_big.webp',
+      image: 'https://joya-energy.com/handoff/images/hero-solar-roof-sunset.jpg',
+      telephone: '+21626788876',
+      email: 'contact@joya-energy.com',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Les Berges du Lac',
+        addressLocality: 'Tunis',
+        addressCountry: 'TN',
+      },
+      areaServed: {
+        '@type': 'Country',
+        name: 'Tunisie',
+      },
     });
   }
 

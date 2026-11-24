@@ -131,20 +131,27 @@ body.is-loaded .js-in {
   }
 }
 
-.hero h1 {
+.hero .hero-slogan {
   color: #fffaf6 !important;
+  font-family: var(--font-display);
   font-size: clamp(36px, 4.6vw, 58px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
   line-height: 1.08;
-  margin-bottom: 20px;
+  margin: 0 auto 20px;
   text-shadow: 0 2px 28px rgba(4, 12, 24, 0.45);
 }
 
+.hero h1.hero-sub,
 .hero-sub {
+  font-family: var(--font-body);
   font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
   line-height: 1.5;
   color: #fffaf6 !important;
   opacity: 0.9;
-  max-width: 46ch;
+  max-width: 54ch;
   margin: 0 auto 36px;
   text-shadow: 0 1px 18px rgba(4, 12, 24, 0.4);
 }

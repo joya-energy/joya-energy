@@ -433,7 +433,7 @@ input,textarea,select,.slider { cursor:auto; }
 .section-head .eyebrow, .eyebrow { font-weight:500; }
 /* De-orange the type system: headings, accent words, eyebrows and value */
 .accent { color:var(--navy); }
-.hero h1 .accent,
+.hero .hero-slogan .accent,
 .impact-cine__title .accent { color:var(--coral); }
 .eyebrow { color:var(--navy); }
 .eyebrow--on-dark { color:#F3B49B; }
@@ -500,7 +500,7 @@ input,textarea,select,.slider { cursor:auto; }
   .hero { padding-top:132px; }
 }
 @media (max-width:360px) {
-  .hero h1 { font-size:31px; }
+  .hero .hero-slogan { font-size:31px; }
 }
 /* Textes courts sur mobile — même sens, moins de lignes */
 .t-m { display:none; }
