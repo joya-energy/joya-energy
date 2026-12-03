@@ -79,8 +79,11 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
+    // Legacy URLs kept as real routes so prerender/crawlers keep working.
     path: 'blogs/:id',
-    redirectTo: 'blog/:id',
+    loadComponent: () =>
+      import('./blogs/blog-detail/blog-detail.component').then((m) => m.BlogDetailComponent),
+    title: 'Article | JOYA Energy',
   },
   {
     path: 'contact',
