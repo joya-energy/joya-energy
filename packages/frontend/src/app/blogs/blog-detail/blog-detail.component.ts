@@ -54,7 +54,7 @@ export class BlogDetailComponent implements OnInit, OnDestroy, AfterViewInit {
         this.seoService.setSEO({
           title: `${p.title} | Blog JOYA Energy`,
           description: p.excerpt,
-          url: `https://joya-energy.com/blogs/${p.id}`,
+          url: `https://joya-energy.com/blog/${p.id}`,
           keywords: 'blog énergie solaire Tunisie, JOYA Energy, ' + p.category,
         });
       }

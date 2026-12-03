@@ -287,7 +287,7 @@
 
       @if (featuredPost) {
       <div class="blog-top" data-anim>
-        <a class="blog-feat" [routerLink]="['/blogs', featuredPost.id]">
+        <a class="blog-feat" [routerLink]="['/blog', featuredPost.id]">
           <img
             [src]="postImage(featuredPost, 0)"
             [alt]="featuredPost.title"
@@ -306,7 +306,7 @@
           <ul>
             @for (post of latestPosts; track post.id; let i = $index) {
             <li>
-              <a [routerLink]="['/blogs', post.id]">
+              <a [routerLink]="['/blog', post.id]">
                 <img
                   [src]="postImage(post, i + 1)"
                   [alt]="post.title"
@@ -366,7 +366,7 @@
         </div>
         <div class="blog-track" id="blogTrack" #blogTrack>
           @for (post of carouselPosts; track post.id; let i = $index) {
-          <a class="bcard" [routerLink]="['/blogs', post.id]">
+          <a class="bcard" [routerLink]="['/blog', post.id]">
             <div class="bcard__img">
               <img [src]="postImage(post, i)" [alt]="post.title" loading="lazy" />
             </div>

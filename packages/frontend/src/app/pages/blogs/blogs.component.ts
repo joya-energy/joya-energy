@@ -67,7 +67,7 @@ export class BlogsComponent implements OnInit, OnDestroy, AfterViewInit {
       title: 'Facture STEG, Délestage & Solaire : Le Blog | Joya Energy',
       description:
         "Réduisez votre facture STEG et protégez votre entreprise contre le délestage. Conseils d'experts sur l'énergie solaire et la performance énergétique.",
-      url: 'https://joya-energy.com/blogs',
+      url: 'https://joya-energy.com/blog',
       keywords:
         'blog énergie solaire Tunisie, facture STEG, délestage, transition énergétique, JOYA Energy',
     });

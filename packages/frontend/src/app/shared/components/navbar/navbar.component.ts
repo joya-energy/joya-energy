@@ -134,6 +134,8 @@ export class NavbarComponent implements OnInit, OnDestroy {
 
   protected isResourcesActive(): boolean {
     const url = this.currentUrl();
-    return url.startsWith('/ressources') || url.startsWith('/blogs');
+    return (
+      url.startsWith('/ressources') || url.startsWith('/blog') || url.startsWith('/blogs')
+    );
   }
 }

@@ -21,7 +21,7 @@
       <div class="blog-grid" data-stagger>
         @if (featuredPost(); as fp) {
         <article class="blog-card-horizontal">
-          <a [routerLink]="['/blogs', fp.id]" class="blog-card-horizontal__link">
+          <a [routerLink]="['/blog', fp.id]" class="blog-card-horizontal__link">
             <div class="blog-card-horizontal__image-wrap">
               <img
                 [src]="fp.imageUrl"
@@ -57,7 +57,7 @@
 
         @for (post of gridPosts(); track post.id) {
         <article class="blog-card">
-          <a [routerLink]="['/blogs', post.id]" class="blog-card__link">
+          <a [routerLink]="['/blog', post.id]" class="blog-card__link">
             <div class="blog-card__image-wrap">
               <img
                 [src]="post.imageUrl"

@@ -3,15 +3,14 @@ import { BLOG_POSTS } from './blogs/data/blog-posts';
 
 export const serverRoutes: ServerRoute[] = [
   {
-    path: 'blogs/:id',
+    path: 'blog/:id',
     renderMode: RenderMode.Prerender,
     async getPrerenderParams() {
-      // Prerender one page per blog post id
       return BLOG_POSTS.map((p) => ({ id: p.id }));
     },
   },
   {
     path: '**',
-    renderMode: RenderMode.Prerender
-  }
+    renderMode: RenderMode.Prerender,
+  },
 ];

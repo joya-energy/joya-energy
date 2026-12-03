@@ -62,16 +62,25 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
-    path: 'blogs',
+    path: 'blog',
     loadComponent: () =>
       import('./pages/blogs/blogs.component').then((m) => m.BlogsComponent),
     title: 'Facture STEG, Délestage & Solaire : Le Blog | Joya Energy',
   },
   {
-    path: 'blogs/:id',
+    path: 'blog/:id',
     loadComponent: () =>
       import('./blogs/blog-detail/blog-detail.component').then((m) => m.BlogDetailComponent),
     title: 'Article | JOYA Energy',
+  },
+  {
+    path: 'blogs',
+    redirectTo: 'blog',
+    pathMatch: 'full',
+  },
+  {
+    path: 'blogs/:id',
+    redirectTo: 'blog/:id',
   },
   {
     path: 'contact',
@@ -136,6 +145,11 @@ export const routes: Routes = [
       import('./pages/bilan-carbon/bilan-carbon.component').then((m) => m.BilanCarbonComponent),
     title: 'Calcul bilan carbone gratuit | Joya Energy',
     data: { hideFooter: true },
+  },
+  {
+    path: 'bilan-carbone',
+    redirectTo: 'bilan-carbon',
+    pathMatch: 'full',
   },
   {
     path: 'simulateur-subventions',

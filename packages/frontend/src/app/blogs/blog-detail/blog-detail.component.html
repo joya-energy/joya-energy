@@ -6,7 +6,7 @@
 
   <div class="wrap blog-detail-container">
     <article class="blog-detail-main reveal reveal-d1" data-anim>
-      <a routerLink="/blogs" class="blog-detail__back">← Retour au blog</a>
+      <a routerLink="/blog" class="blog-detail__back">← Retour au blog</a>
       <span class="eyebrow">{{ p.category }}</span>
       <h1 class="blog-detail__title">{{ p.title }}</h1>
       <div class="blog-detail__meta">
@@ -45,7 +45,7 @@
       <ul class="blog-detail-related">
         @for (related of relatedPosts(); track related.id) {
         <li class="blog-detail-related__item">
-          <a [routerLink]="['/blogs', related.id]" class="blog-detail-related__link">
+          <a [routerLink]="['/blog', related.id]" class="blog-detail-related__link">
             <div class="blog-detail-related__thumb">
               <img [src]="related.imageUrl" [alt]="related.title" />
             </div>
@@ -66,7 +66,7 @@
 <main id="main" class="blog-detail-page blog-detail-page--not-found">
   <div class="wrap">
     <p>Article introuvable.</p>
-    <a routerLink="/blogs" class="blog-detail__back">← Retour au blog</a>
+    <a routerLink="/blog" class="blog-detail__back">← Retour au blog</a>
   </div>
 </main>
 }

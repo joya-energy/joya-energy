@@ -156,6 +156,13 @@
         <a routerLink="/ressources" fragment="outils" (click)="closeMobileMenu()">Simulateurs</a>
         <a routerLink="/ressources" fragment="blog" (click)="closeMobileMenu()">Blog</a>
       </div>
+      <a
+        [href]="startProjectUrl"
+        class="btn btn-primary nav__mobile-cta"
+        (click)="closeMobileMenu()"
+      >
+        <span>Passer au solaire</span>
+      </a>
     </div>
   </div>
 </header>
