@@ -63,7 +63,7 @@ export class RessourcesSimulatorsSectionComponent {
         { bold: "Pistes d'actions", text: 'pour votre stratégie bas-carbone.' },
       ],
       buttonText: 'Calculer mon Empreinte Carbone',
-      routerLink: '/bilan-carbon',
+      routerLink: '/bilan-carbone',
       accentColor: 'teal',
     },
     {

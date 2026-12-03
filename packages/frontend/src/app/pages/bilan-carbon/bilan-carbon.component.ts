@@ -240,7 +240,7 @@ export class BilanCarbonComponent implements OnInit, AfterViewInit, OnDestroy {
       title: 'Calcul bilan carbone gratuit | Joya Energy',
       description:
         'Calculez gratuitement le bilan carbone de votre entreprise en Tunisie, mesurez le CO2 évité grâce au solaire',
-      url: 'https://joya-energy.com/bilan-carbon',
+      url: 'https://joya-energy.com/bilan-carbone',
       keywords:
         'calcul bilan carbone entreprise, CO2 évité, bilan carbone Tunisie, empreinte carbone entreprise, solaire',
     });

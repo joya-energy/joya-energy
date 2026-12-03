@@ -2,6 +2,23 @@
   "buildCommand": "npm install --prefix ../.. && node scripts/generate-env.js && node ../../node_modules/@angular/cli/bin/ng.js build --configuration production",
   "outputDirectory": "dist/joya-frontend/browser",
   "installCommand": "echo 'Skipping install, will run from buildCommand'",
+  "redirects": [
+    {
+      "source": "/bilan-carbon",
+      "destination": "/bilan-carbone",
+      "permanent": true
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/:id",
+      "destination": "/blog/:id",
+      "permanent": true
+    }
+  ],
   "rewrites": [{ "source": "/((?!.*\\.).*$)", "destination": "/index.html" }],
   "headers": [
     {

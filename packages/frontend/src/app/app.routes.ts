@@ -79,11 +79,8 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
-    // Legacy URLs kept as real routes so prerender/crawlers keep working.
     path: 'blogs/:id',
-    loadComponent: () =>
-      import('./blogs/blog-detail/blog-detail.component').then((m) => m.BlogDetailComponent),
-    title: 'Article | JOYA Energy',
+    redirectTo: 'blog/:id',
   },
   {
     path: 'contact',
@@ -143,19 +140,16 @@ export const routes: Routes = [
     data: { hideFooter: true },
   },
   {
-    path: 'bilan-carbon',
+    path: 'bilan-carbone',
     loadComponent: () =>
       import('./pages/bilan-carbon/bilan-carbon.component').then((m) => m.BilanCarbonComponent),
     title: 'Calcul bilan carbone gratuit | Joya Energy',
     data: { hideFooter: true },
   },
   {
-    // SEO-doc alias (same page as /bilan-carbon)
-    path: 'bilan-carbone',
-    loadComponent: () =>
-      import('./pages/bilan-carbon/bilan-carbon.component').then((m) => m.BilanCarbonComponent),
-    title: 'Calcul bilan carbone gratuit | Joya Energy',
-    data: { hideFooter: true },
+    path: 'bilan-carbon',
+    redirectTo: 'bilan-carbone',
+    pathMatch: 'full',
   },
   {
     path: 'simulateur-subventions',
