@@ -150,9 +150,12 @@ export const routes: Routes = [
     data: { hideFooter: true },
   },
   {
+    // SEO-doc alias (same page as /bilan-carbon)
     path: 'bilan-carbone',
-    redirectTo: 'bilan-carbon',
-    pathMatch: 'full',
+    loadComponent: () =>
+      import('./pages/bilan-carbon/bilan-carbon.component').then((m) => m.BilanCarbonComponent),
+    title: 'Calcul bilan carbone gratuit | Joya Energy',
+    data: { hideFooter: true },
   },
   {
     path: 'simulateur-subventions',
