@@ -48,9 +48,19 @@
 
       <div class="aud__lede">
         <span class="aud__kicker">Calculateur bilan carbone</span>
-        <h1 class="aud__q" id="audQ">{{ currentStepData().title }}</h1>
+        @if (currentStep() === 1) {
+        <h1 class="aud__q" id="audQ">Calcul du bilan carbone de votre entreprise.</h1>
+        <p class="aud__sub">
+          Renseignez votre secteur et vos consommations (électricité, carburant, gaz…) : l'outil
+          estime les émissions de CO₂ de votre entreprise, identifie vos principales sources et
+          montre l'effet du solaire sur votre empreinte.
+        </p>
+        <h2 class="aud__step-title">{{ currentStepData().title }}</h2>
+        } @else {
+        <h2 class="aud__q" id="audQ">{{ currentStepData().title }}</h2>
         @if (currentStepData().description) {
         <p class="aud__sub">{{ currentStepData().description }}</p>
+        }
         }
       </div>
       }

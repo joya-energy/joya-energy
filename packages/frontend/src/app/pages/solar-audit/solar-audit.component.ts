@@ -1189,12 +1189,12 @@ export class SolarAuditComponent implements OnInit, AfterViewInit, OnDestroy {
       });
     } else {
       this.seoService.setSEO({
-        title: 'Simulation & Production Photovoltaïque Entreprise | Joya Energy',
+        title: 'Simulation facture STEG et économies solaires | Joya Energy',
         description:
-          'Calculez la production photovoltaïque et le potentiel solaire de votre entreprise. Obtenez une estimation de vos économies et de votre coût au kWh.',
+          'Entrez votre facture STEG et estimez gratuitement la production photovoltaïque, vos économies et votre coût au kWh. Résultat en quelques minutes.',
         url: 'https://joya-energy.com/audit-solaire',
         keywords:
-          'production photovoltaïque, potentiel solaire, coût kWh, simulation solaire entreprise, panneaux photovoltaïques Tunisie',
+          'facture STEG, production photovoltaïque, économies solaires, coût kWh, simulation solaire entreprise Tunisie',
       });
     }
 

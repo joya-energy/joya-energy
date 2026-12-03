@@ -46,7 +46,7 @@ export class SecteursComponent implements OnInit, AfterViewInit, OnDestroy {
     {
       key: 'ecole',
       label: 'Éducation',
-      title: 'Éducation',
+      title: 'Education: Panneaux solaires sans investissement',
       body: 'Facture élevée en journée (climatisation, éclairage, équipements) : un profil en phase avec la production solaire diurne.',
       chips: [
         { small: 'Consommation', span: 'Élevée en journée' },
@@ -64,7 +64,7 @@ export class SecteursComponent implements OnInit, AfterViewInit, OnDestroy {
     {
       key: 'sante',
       label: 'Santé',
-      title: 'Santé',
+      title: 'Santé: Panneaux solaires sans investissement',
       body: "Consommation continue et critique (réfrigération, équipements médicaux) : la fiabilité compte autant que l'économie.",
       chips: [
         { small: 'Consommation', span: 'Continue et critique' },
@@ -82,7 +82,7 @@ export class SecteursComponent implements OnInit, AfterViewInit, OnDestroy {
     {
       key: 'agro',
       label: 'Agroalimentaire',
-      title: 'Agroalimentaire',
+      title: 'Agroalimentaire: Panneaux solaires sans investissement',
       body: "Fours, chambres froides, lignes de production : une des consommations les plus élevées des PME, donc un fort potentiel d'économies.",
       chips: [
         { small: 'Consommation', span: 'Parmi les plus élevées des PME' },
@@ -95,7 +95,7 @@ export class SecteursComponent implements OnInit, AfterViewInit, OnDestroy {
     {
       key: 'hotellerie',
       label: 'Hôtellerie',
-      title: 'Hôtellerie',
+      title: 'Hotellerie: Panneaux solaires sans investissement',
       body: "Pics saisonniers (climatisation, eau chaude) : le solaire lisse les coûts sur l'année, sans avance en basse saison.",
       chips: [
         { small: 'Consommation', span: 'Pics saisonniers' },
@@ -108,7 +108,7 @@ export class SecteursComponent implements OnInit, AfterViewInit, OnDestroy {
     {
       key: 'industrie',
       label: 'Industrie & PME',
-      title: 'Industrie & PME',
+      title: 'Industries et PME: Panneaux solaires sans investissement',
       body: 'Consommation régulière et prévisible : idéal pour un contrat de service énergétique long terme, aux économies stables.',
       chips: [
         { small: 'Consommation', span: 'Régulière et prévisible' },
@@ -129,11 +129,12 @@ export class SecteursComponent implements OnInit, AfterViewInit, OnDestroy {
 
   ngOnInit(): void {
     this.seoService.setSEO({
-      title: 'Secteurs — Joya Energy',
+      title: 'Centrale solaire photovoltaïque par secteur | Joya Energy',
       description:
-        'École, clinique, boulangerie, hôtel, PME industrielle : le solaire adapté au profil de consommation de chaque secteur.',
+        'Écoles, cliniques, hôtels, agroalimentaire, industrie : une centrale solaire photovoltaïque dimensionnée pour la consommation de votre secteur en Tunisie.',
       url: 'https://joya-energy.com/secteurs',
-      keywords: 'secteurs, éducation, santé, agroalimentaire, hôtellerie, industrie, solaire Tunisie',
+      keywords:
+        'centrale solaire photovoltaïque, panneaux solaires, secteurs, éducation, santé, agroalimentaire, hôtellerie, industrie Tunisie',
     });
 
     this.fragmentSub = this.route.fragment.subscribe((fragment) => {

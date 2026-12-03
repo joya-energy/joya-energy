@@ -237,12 +237,12 @@ export class BilanCarbonComponent implements OnInit, AfterViewInit, OnDestroy {
     }
 
     this.seoService.setSEO({
-      title: 'Bilan Carbone | JOYA Energy',
+      title: 'Calcul bilan carbone gratuit | Joya Energy',
       description:
-        "Calculez l'empreinte carbone de votre entreprise en Tunisie avec JOYA Energy. Identifiez vos sources d'émissions et découvrez comment réduire votre impact environnemental.",
+        'Calculez gratuitement le bilan carbone de votre entreprise en Tunisie, mesurez le CO2 évité grâce au solaire',
       url: 'https://joya-energy.com/bilan-carbon',
       keywords:
-        'bilan carbone Tunisie, empreinte carbone entreprise, calcul CO2 Tunisie, réduction émissions Tunisie, transition énergétique Tunisie',
+        'calcul bilan carbone entreprise, CO2 évité, bilan carbone Tunisie, empreinte carbone entreprise, solaire',
     });
 
     this.formSubscription = this.form.valueChanges.subscribe(() => {

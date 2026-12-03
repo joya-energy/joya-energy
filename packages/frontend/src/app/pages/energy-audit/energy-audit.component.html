@@ -48,9 +48,19 @@
 
       <div class="aud__lede">
         <span class="aud__kicker">Calculateur d'audit énergétique</span>
-        <h1 class="aud__q" id="audQ">{{ currentStepData().title }}</h1>
+        @if (currentStep() === 1) {
+        <h1 class="aud__q" id="audQ">Audit énergétique de votre entreprise.</h1>
+        <p class="aud__sub">
+          Décrivez votre bâtiment et vos usages (climatisation, éclairage, équipements, horaires)
+          : l'audit identifie où part votre énergie et les actions les plus rentables, solaire
+          compris.
+        </p>
+        <h2 class="aud__step-title">{{ currentStepData().title }}</h2>
+        } @else {
+        <h2 class="aud__q" id="audQ">{{ currentStepData().title }}</h2>
         @if (currentStepData().description) {
         <p class="aud__sub">{{ currentStepData().description }}</p>
+        }
         }
       </div>
       }

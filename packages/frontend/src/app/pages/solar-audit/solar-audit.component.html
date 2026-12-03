@@ -50,11 +50,21 @@
         <span class="aud__kicker">
           {{ isBillAnalysisMode() ? 'Analyse facture' : "Calculateur d'audit solaire" }}
         </span>
-        <h1 class="aud__q" id="audQ">{{ currentStepData().title }}</h1>
-                @if (currentStepData().description) {
+        @if (!isBillAnalysisMode() && currentStep() === 1) {
+        <h1 class="aud__q" id="audQ">Simulez vos économies sur votre facture STEG.</h1>
+        <p class="aud__sub">
+          Votre facture STEG est difficile à lire ? Téléversez-la : Joya décrypte votre
+          consommation et votre tarif (basse ou moyenne tension), puis vous montre les
+          économies possibles avec le solaire. Gratuit et sans engagement.
+        </p>
+        <h2 class="aud__step-title">{{ currentStepData().title }}</h2>
+        } @else {
+        <h2 class="aud__q" id="audQ">{{ currentStepData().title }}</h2>
+        @if (currentStepData().description) {
         <p class="aud__sub">{{ currentStepData().description }}</p>
-                }
-              </div>
+        }
+        }
+      </div>
       }
 
       <form [formGroup]="form" id="audForm" novalidate autocomplete="off">
@@ -71,18 +81,6 @@
                   ></app-ui-bill-extractor>
                 </div>
                 } @else {
-          <div class="aud__note">
-            <p>
-              Ce simulateur analyse les informations renseignées pour estimer la production
-              photovoltaïque de votre bâtiment, votre potentiel solaire, vos économies d'énergie et
-              la baisse de votre coût au kWh
-                  </p>
-                  <p>
-              Pour obtenir une estimation plus précise, renseignez le montant de votre dernière
-              facture STEG et son mois de référence.
-                  </p>
-                </div>
-
           <div class="f" formGroupName="consumption">
             <span class="lab">Avez-vous une facture photo&nbsp;?</span>
             <div class="tariff" role="group" aria-label="Avez-vous une facture photo ?">

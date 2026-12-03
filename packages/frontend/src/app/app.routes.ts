@@ -25,13 +25,13 @@ export const routes: Routes = [
       import('./pages/notre-solution/notre-solution.component').then(
         (m) => m.NotreSolutionComponent
       ),
-    title: 'Modèle ESCo & Solution Énergétique Entreprise | Joya Energy',
+    title: 'Installation photovoltaïque sans investissement | Joya Energy',
   },
   {
     path: 'secteurs',
     loadComponent: () =>
       import('./pages/secteurs/secteurs.component').then((m) => m.SecteursComponent),
-    title: 'Secteurs — Joya Energy',
+    title: 'Centrale solaire photovoltaïque par secteur | Joya Energy',
   },
   {
     path: 'plateforme-digitale',
@@ -118,7 +118,7 @@ export const routes: Routes = [
     path: 'audit-solaire',
     loadComponent: () =>
       import('./pages/solar-audit/solar-audit.component').then((m) => m.SolarAuditComponent),
-    title: 'Simulation & Production Photovoltaïque Entreprise | Joya Energy',
+    title: 'Simulation facture STEG et économies solaires | Joya Energy',
     data: { hideFooter: true },
   },
   {
@@ -127,14 +127,14 @@ export const routes: Routes = [
       import('./pages/comparaison-financements/comparaison-financements.component').then(
         (m) => m.ComparaisonFinancementsComponent
       ),
-    title: "Comparateur d'options | JOYA Energy",
+    title: 'Crédit STEG photovoltaïque : comparez vos options | Joya Energy',
     data: { hideFooter: true },
   },
   {
     path: 'bilan-carbon',
     loadComponent: () =>
       import('./pages/bilan-carbon/bilan-carbon.component').then((m) => m.BilanCarbonComponent),
-    title: 'Bilan Carbone | JOYA Energy',
+    title: 'Calcul bilan carbone gratuit | Joya Energy',
     data: { hideFooter: true },
   },
   {

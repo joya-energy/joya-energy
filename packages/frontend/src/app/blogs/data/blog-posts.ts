@@ -271,6 +271,71 @@ Prêt à franchir le pas et à maximiser vos économies d'énergie grâce au sto
 
 `,
   },
+  {
+    id: 'subvention-photovoltaique-tunisie',
+    title: 'Subvention photovoltaïque en Tunisie : ce qu’il faut savoir',
+    excerpt:
+      'Comprendre la subvention photovoltaïque en Tunisie, le rôle du Fonds de Transition Énergétique et comment estimer votre prime avant de lancer un projet.',
+    imageUrl: '/blog1.webp',
+    date: '03 Dec 2026',
+    category: 'Subventions',
+    author: {
+      name: 'Équipe Joya Energy',
+      role: 'Transition énergétique',
+    },
+    content: `
+# Subvention photovoltaïque en Tunisie : ce qu’il faut savoir
+
+Installer des panneaux solaires en Tunisie peut s’accompagner d’aides publiques. La plus connue est liée au Fonds de Transition Énergétique (FTE) : une subvention photovoltaïque destinée à accélérer les projets d’entreprises et à réduire le coût d’entrée dans l’autoconsommation.
+
+## Pourquoi une subvention photovoltaïque ?
+
+Le solaire professionnel baisse durablement la facture STEG, mais l’investissement initial freine encore beaucoup de PME. Une subvention photovoltaïque bien ciblée :
+Aide à rentabiliser plus vite l’installation
+Réduit le besoin de trésorerie au démarrage
+Encourage les projets dimensionnés sur la consommation réelle du site
+
+## Qui peut en bénéficier ?
+
+Les conditions évoluent selon les appels et les catégories d’acteurs. En pratique, les entreprises doivent souvent justifier :
+Un projet photovoltaïque raccordé et conforme
+Un dimensionnement cohérent avec la consommation
+Un dossier technique et administratif complet
+
+Avant de déposer un dossier, vérifiez l’éligibilité de votre profil (secteur, puissance, statut juridique) et les pièces demandées.
+
+## Subvention, crédit STEG et modèle sans investissement
+
+La subvention photovoltaïque n’est pas la seule option. Selon votre situation, vous pouvez combiner ou comparer :
+Une prime / subvention FTE
+Un financement bancaire ou crédit dédié
+Un contrat sans investissement initial (Joya installe, vous payez sur les économies)
+
+Le bon choix dépend de votre capacité d’investissement, de votre urgence à baisser la facture et du temps administratif que vous pouvez consacrer au dossier.
+
+## Comment estimer votre subvention photovoltaïque ?
+
+Pour une première idée de montant :
+Évaluez votre consommation et votre facture STEG
+Estimez la puissance utile (kWc) pour votre toiture ou parking
+Utilisez un simulateur de prime pour obtenir un ordre de grandeur
+
+Joya Energy propose un simulateur de subventions pour estimer rapidement la prime potentielle, puis un accompagnement pour passer de l’estimation au projet.
+
+## Les erreurs fréquentes à éviter
+
+Sous-estimer les délais administratifs
+Dimensionner trop grand sans regarder le profil de charge
+Ignorer la maintenance et le suivi de performance
+Comparer uniquement le coût d’achat, sans compter les économies réelles sur 20 ans
+
+## Conclusion
+
+La subvention photovoltaïque en Tunisie peut accélérer votre passage au solaire, à condition de démarrer avec les bons chiffres : facture, consommation, puissance et scénario de financement. Si vous voulez avancer sans immobiliser de capital, le modèle Joya (0 DT d’investissement initial) reste une alternative complémentaire à la prime.
+
+Prêt à estimer votre subvention photovoltaïque ? Lancez le simulateur ou contactez nos équipes pour une étude personnalisée.
+`,
+  },
 ];
 
 export function getBlogPostById(id: string): BlogPost | undefined {

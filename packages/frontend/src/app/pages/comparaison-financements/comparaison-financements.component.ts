@@ -198,12 +198,12 @@ export class ComparaisonFinancementsComponent implements OnInit, AfterViewInit, 
     }
 
     this.seoService.setSEO({
-      title: "Comparateur d'options | JOYA Energy",
+      title: 'Crédit STEG photovoltaïque : comparez vos options | Joya Energy',
       description:
-        'Comparez les différentes options pour votre projet solaire en Tunisie : ESCO, option bancaire, leasing ou comptant. Trouvez la solution la plus adaptée à votre entreprise.',
+        'Comparez crédit STEG photovoltaïque, ESCO, leasing et comptant pour votre projet solaire en Tunisie. Trouvez l’option la plus adaptée à votre entreprise.',
       url: 'https://joya-energy.com/comparaison-financements',
       keywords:
-        'options projet solaire Tunisie, comparateur options énergie solaire, ESCO Tunisie, panneaux solaires Tunisie, leasing solaire Tunisie',
+        'crédit STEG photovoltaïque, comparateur options énergie solaire, ESCO Tunisie, leasing solaire Tunisie, financement solaire',
     });
 
     if (isPlatformBrowser(this.platformId)) {

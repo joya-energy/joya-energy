@@ -235,10 +235,10 @@ export class EnergyAuditComponent implements OnInit, AfterViewInit, OnDestroy {
     this.seoService.setSEO({
       title: 'Audit énergétique pour entreprises | Joya Energy',
       description:
-        'Analysez la consommation et la performance énergétique de votre entreprise avec Joya Energy.',
+        "Audit énergétique pour entreprises en Tunisie : analyse de vos consommations, pistes d'économies et potentiel solaire.",
       url: 'https://joya-energy.com/audit-energetique',
       keywords:
-        'audit énergétique, efficacité énergétique, performance énergétique, consommation énergétique, Tunisie',
+        'bureau audit énergétique, audit énergétique entreprise Tunisie, efficacité énergétique, potentiel solaire',
     });
 
     this.form.valueChanges.subscribe(() => {

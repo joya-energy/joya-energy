@@ -49,7 +49,7 @@
               }
               <span>{{ pad(i + 1) }} / {{ pad(sectors.length) }}</span>
             </div>
-            <h2 [class.long]="sector.key === 'agro'">{{ sector.title }}</h2>
+            <h2 class="long">{{ sector.title }}</h2>
             <p>{{ sector.body }}</p>
             <div class="sector-scene__chips">
               @for (chip of sector.chips; track chip.small) {

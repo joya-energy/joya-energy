@@ -57,12 +57,12 @@ export class NotreSolutionComponent implements OnInit, AfterViewInit {
 
   ngOnInit(): void {
     this.seoService.setSEO({
-      title: 'Solution — Joya Energy',
+      title: 'Installation photovoltaïque sans investissement | Joya Energy',
       description:
-        "Audit, installation et suivi de la performance dans un seul contrat de service énergétique — 0 DT d'investissement initial.",
+        "Installation photovoltaïque clé en main en Tunisie : audit, centrale en toiture, maintenance et suivi dans un seul contrat. 0 DT d'investissement initial.",
       url: 'https://joya-energy.com/notre-solution',
       keywords:
-        'solution énergétique Tunisie, contrat de service énergétique, solaire entreprise, suivi performance Joya OS',
+        'installation photovoltaïque, photovoltaïque sans investissement, centrale photovoltaïque toiture, autoproduction électricité, onduleur hybride, Joya Energy',
     });
   }
 
